@@ -9,7 +9,7 @@ New features, challenges, moving around material from the lessons happens in the
 
 All teaching should be done from the stable lessons. Stable lessons are released every 3 months. Fixing typos and bugs can be done for the active stable version. We strive to go through a comprehensive review process of the lesson before they are released to limit the need for fixing things once a lesson is released. Stable versions are named `vYYYYMM.x` where YYYY represents the 4-digit year, MM the 2-digit month, and x the minor version number (e.g., `v201702.0` for the initial version of the lesson released in February 2017).
 
-![](http://imgur.com/dhdZGah)
+![](http://i.imgur.com/u14l6Gb.png)
 
 Checklist of tasks to complete before release:
 - [ ] check that the learning objectives reflect the content of the lessons
