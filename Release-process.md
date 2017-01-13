@@ -23,6 +23,7 @@ Checklist of tasks to complete before release:
 - [ ] check that the setup instructions are up to date (e.g., update version numbers as needed)
 - [ ] check that the data is available and that mentions to data in the lessons is accurate
 - [ ] check that all the links within the lessons work
+- [ ] make sure that the formatting of the code in the lesson look good (e.g., no weird line breaks)
 - [ ] update README as needed
 - [ ] update the release notes (NEWS)
 - [ ] tag release on GitHub
