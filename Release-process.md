@@ -33,9 +33,9 @@ Checklist of tasks to complete before release:
 - [ ] check that the live coding examples work as expected
 - [ ] check that challenges and their solutions work as expected
 - [ ] check that the setup instructions are up to date (e.g., update version numbers as needed)
-- [ ] check that the data is available and that mentions to data in the lessons is accurate
-- [ ] check that all the links within the lessons work
-- [ ] make sure that the formatting of the code in the lesson look good (e.g., no weird line breaks)
+- [ ] check that the data is available and that mentions of the data in the lessons are accurate
+- [ ] check that all the links within the lessons work (this should be automated)
+- [ ] make sure that the formatting of the code in the lesson looks good (e.g., no weird line breaks)
 - [ ] update README as needed
 - [ ] update the release notes (NEWS)
 - [ ] tag release on GitHub
