@@ -32,6 +32,7 @@ Checklist of tasks to complete before release:
 - [ ] check for typos
 - [ ] check that the live coding examples work as expected
 - [ ] check that challenges and their solutions work as expected
+- [ ] check that the challenges test skills that have been seen
 - [ ] check that the setup instructions are up to date (e.g., update version numbers as needed)
 - [ ] check that the data is available and that mentions of the data in the lessons are accurate
 - [ ] check that all the links within the lessons work (this should be automated)
