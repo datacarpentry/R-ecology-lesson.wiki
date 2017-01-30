@@ -35,6 +35,7 @@ Checklist of tasks to complete before release:
 - [ ] check that the challenges test skills that have been seen
 - [ ] check that the setup instructions are up to date (e.g., update version numbers as needed)
 - [ ] check that the data is available and that mentions of the data in the lessons are accurate
+- [ ] check that the instructor guide is up to date with the content of the lessons
 - [ ] check that all the links within the lessons work (this should be automated)
 - [ ] make sure that the formatting of the code in the lesson looks good (e.g., no weird line breaks)
 - [ ] update README as needed
